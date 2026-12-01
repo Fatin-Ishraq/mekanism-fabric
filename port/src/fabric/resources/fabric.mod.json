@@ -31,15 +31,6 @@
     ],
     "client": [
       "mekanism.fabric.client.MekanismFabricClient"
-    ],
-    "jei_mod_plugin": [
-      "mekanism.client.recipe_viewer.jei.MekanismJEI"
-    ],
-    "emi": [
-      "mekanism.client.recipe_viewer.emi.MekanismEmi"
-    ],
-    "jade": [
-      "mekanism.common.integration.lookingat.jade.MekanismJadePlugin"
     ]
   },
   "mixins": [
