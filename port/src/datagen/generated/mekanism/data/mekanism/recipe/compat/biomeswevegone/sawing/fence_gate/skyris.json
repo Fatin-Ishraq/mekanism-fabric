@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:skyris_fence_gate"
+    "ingredient": "biomeswevegone:skyris_fence_gate"
   },
   "main_output": {
     "count": 2,

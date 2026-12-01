@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:witch_hazel_boat"
+    "ingredient": "biomeswevegone:witch_hazel_boat"
   },
   "main_output": {
     "count": 5,

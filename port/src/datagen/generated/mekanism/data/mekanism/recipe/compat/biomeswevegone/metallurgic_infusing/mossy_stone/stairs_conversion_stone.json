@@ -12,7 +12,7 @@
   },
   "item_input": {
     "count": 1,
-    "item": "minecraft:stone_stairs"
+    "ingredient": "minecraft:stone_stairs"
   },
   "output": {
     "count": 1,

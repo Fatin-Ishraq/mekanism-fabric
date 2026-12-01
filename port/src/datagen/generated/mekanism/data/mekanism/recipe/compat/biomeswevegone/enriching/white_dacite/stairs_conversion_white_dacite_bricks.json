@@ -9,7 +9,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:white_dacite_brick_stairs"
+    "ingredient": "biomeswevegone:white_dacite_brick_stairs"
   },
   "output": {
     "count": 1,

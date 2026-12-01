@@ -15,7 +15,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:dye/makes_2_white_dye"
+    "ingredient": "#biomeswevegone:dye/makes_2_white_dye"
   },
   "output": {
     "count": 4,

@@ -9,7 +9,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:chiseled_white_dacite_bricks"
+    "ingredient": "biomeswevegone:chiseled_white_dacite_bricks"
   },
   "output": {
     "count": 1,

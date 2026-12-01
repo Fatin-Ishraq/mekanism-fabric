@@ -15,7 +15,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:dye/makes_pink_dye"
+    "ingredient": "#biomeswevegone:dye/makes_pink_dye"
   },
   "output": {
     "count": 2,

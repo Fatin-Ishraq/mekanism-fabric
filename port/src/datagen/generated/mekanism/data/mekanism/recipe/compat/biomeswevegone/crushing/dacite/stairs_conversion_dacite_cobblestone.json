@@ -9,7 +9,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:dacite_cobblestone_stairs"
+    "ingredient": "biomeswevegone:dacite_cobblestone_stairs"
   },
   "output": {
     "count": 1,

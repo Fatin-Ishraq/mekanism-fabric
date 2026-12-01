@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "minecraft:cooked_chicken"
+    "ingredient": "minecraft:cooked_chicken"
   },
   "main_output": {
     "count": 2,

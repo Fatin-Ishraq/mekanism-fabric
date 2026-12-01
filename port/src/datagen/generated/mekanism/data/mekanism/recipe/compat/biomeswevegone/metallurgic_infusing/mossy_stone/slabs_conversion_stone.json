@@ -12,7 +12,7 @@
   },
   "item_input": {
     "count": 1,
-    "item": "minecraft:stone_slab"
+    "ingredient": "minecraft:stone_slab"
   },
   "output": {
     "count": 1,

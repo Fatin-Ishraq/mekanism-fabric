@@ -8,7 +8,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:mossy_red_rock_brick_stairs"
+    "ingredient": "biomeswevegone:mossy_red_rock_brick_stairs"
   },
   "output": {
     "count": 1,

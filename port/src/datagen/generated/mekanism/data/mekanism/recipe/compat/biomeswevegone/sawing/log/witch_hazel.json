@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:witch_hazel_logs"
+    "ingredient": "#biomeswevegone:witch_hazel_logs"
   },
   "main_output": {
     "count": 6,

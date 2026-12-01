@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:white_mangrove_logs"
+    "ingredient": "#biomeswevegone:white_mangrove_logs"
   },
   "main_output": {
     "count": 6,

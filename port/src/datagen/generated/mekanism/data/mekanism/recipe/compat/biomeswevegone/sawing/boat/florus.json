@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:florus_boat"
+    "ingredient": "biomeswevegone:florus_boat"
   },
   "main_output": {
     "count": 5,

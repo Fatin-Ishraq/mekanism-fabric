@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:rainbow_eucalyptus_logs"
+    "ingredient": "#biomeswevegone:rainbow_eucalyptus_logs"
   },
   "main_output": {
     "count": 6,

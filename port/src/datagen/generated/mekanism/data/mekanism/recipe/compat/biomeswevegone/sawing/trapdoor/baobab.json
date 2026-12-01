@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:baobab_trapdoor"
+    "ingredient": "biomeswevegone:baobab_trapdoor"
   },
   "main_output": {
     "count": 3,

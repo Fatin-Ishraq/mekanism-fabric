@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:skyris_logs"
+    "ingredient": "#biomeswevegone:skyris_logs"
   },
   "main_output": {
     "count": 6,

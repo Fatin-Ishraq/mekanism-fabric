@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:mahogany_pressure_plate"
+    "ingredient": "biomeswevegone:mahogany_pressure_plate"
   },
   "main_output": {
     "count": 1,

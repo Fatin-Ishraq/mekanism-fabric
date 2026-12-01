@@ -9,7 +9,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:cracked_white_dacite_brick_stairs"
+    "ingredient": "biomeswevegone:cracked_white_dacite_brick_stairs"
   },
   "output": {
     "count": 1,

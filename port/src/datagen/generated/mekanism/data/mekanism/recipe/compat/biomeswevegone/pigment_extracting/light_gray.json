@@ -15,7 +15,7 @@
   "type": "mekanism:pigment_extracting",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:dye/makes_light_gray_dye"
+    "ingredient": "#biomeswevegone:dye/makes_light_gray_dye"
   },
   "output": {
     "amount": 768,

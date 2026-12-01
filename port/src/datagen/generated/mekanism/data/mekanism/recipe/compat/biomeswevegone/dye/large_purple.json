@@ -15,7 +15,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:dye/makes_2_purple_dye"
+    "ingredient": "#biomeswevegone:dye/makes_2_purple_dye"
   },
   "output": {
     "count": 4,

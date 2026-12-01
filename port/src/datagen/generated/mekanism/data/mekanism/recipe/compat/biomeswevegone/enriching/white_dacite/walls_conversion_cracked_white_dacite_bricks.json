@@ -9,7 +9,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:cracked_white_dacite_brick_wall"
+    "ingredient": "biomeswevegone:cracked_white_dacite_brick_wall"
   },
   "output": {
     "count": 1,

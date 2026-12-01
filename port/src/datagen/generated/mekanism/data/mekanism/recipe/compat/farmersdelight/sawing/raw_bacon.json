@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "minecraft:porkchop"
+    "ingredient": "minecraft:porkchop"
   },
   "main_output": {
     "count": 2,

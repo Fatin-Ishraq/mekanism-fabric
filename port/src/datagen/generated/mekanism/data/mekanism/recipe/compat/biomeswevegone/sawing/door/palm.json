@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:palm_door"
+    "ingredient": "biomeswevegone:palm_door"
   },
   "main_output": {
     "count": 2,

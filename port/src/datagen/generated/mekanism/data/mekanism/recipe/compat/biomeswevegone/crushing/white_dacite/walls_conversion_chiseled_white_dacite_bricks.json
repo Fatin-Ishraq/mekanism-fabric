@@ -9,7 +9,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:chiseled_white_dacite_brick_wall"
+    "ingredient": "biomeswevegone:chiseled_white_dacite_brick_wall"
   },
   "output": {
     "count": 1,

@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:cika_logs"
+    "ingredient": "#biomeswevegone:cika_logs"
   },
   "main_output": {
     "count": 6,

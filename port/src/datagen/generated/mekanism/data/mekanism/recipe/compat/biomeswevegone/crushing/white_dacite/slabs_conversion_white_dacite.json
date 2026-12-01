@@ -9,7 +9,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:white_dacite_slab"
+    "ingredient": "biomeswevegone:white_dacite_slab"
   },
   "output": {
     "count": 1,

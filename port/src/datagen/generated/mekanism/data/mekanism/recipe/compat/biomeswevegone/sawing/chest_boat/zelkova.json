@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:zelkova_chest_boat"
+    "ingredient": "biomeswevegone:zelkova_chest_boat"
   },
   "main_output": {
     "count": 1,

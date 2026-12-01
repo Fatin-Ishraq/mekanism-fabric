@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:green_enchanted_hanging_sign"
+    "ingredient": "biomeswevegone:green_enchanted_hanging_sign"
   },
   "main_output": {
     "count": 2,

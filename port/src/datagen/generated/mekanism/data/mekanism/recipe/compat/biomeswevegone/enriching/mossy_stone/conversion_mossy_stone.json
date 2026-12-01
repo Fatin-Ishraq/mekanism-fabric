@@ -8,7 +8,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:mossy_stone"
+    "ingredient": "biomeswevegone:mossy_stone"
   },
   "output": {
     "count": 1,

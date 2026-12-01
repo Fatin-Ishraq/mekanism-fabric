@@ -12,7 +12,7 @@
   },
   "item_input": {
     "count": 1,
-    "item": "biomeswevegone:red_rock_bricks"
+    "ingredient": "biomeswevegone:red_rock_bricks"
   },
   "output": {
     "count": 1,

@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:zelkova_logs"
+    "ingredient": "#biomeswevegone:zelkova_logs"
   },
   "main_output": {
     "count": 6,

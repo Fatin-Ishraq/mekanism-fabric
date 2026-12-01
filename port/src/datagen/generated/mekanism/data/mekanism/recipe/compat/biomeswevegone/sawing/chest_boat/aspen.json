@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:aspen_chest_boat"
+    "ingredient": "biomeswevegone:aspen_chest_boat"
   },
   "main_output": {
     "count": 1,

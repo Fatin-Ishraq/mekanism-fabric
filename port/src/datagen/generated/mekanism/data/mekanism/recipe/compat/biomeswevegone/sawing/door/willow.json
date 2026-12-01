@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:willow_door"
+    "ingredient": "biomeswevegone:willow_door"
   },
   "main_output": {
     "count": 2,

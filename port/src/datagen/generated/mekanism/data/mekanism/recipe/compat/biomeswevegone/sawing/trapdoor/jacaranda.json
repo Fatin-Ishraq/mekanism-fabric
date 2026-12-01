@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:jacaranda_trapdoor"
+    "ingredient": "biomeswevegone:jacaranda_trapdoor"
   },
   "main_output": {
     "count": 3,

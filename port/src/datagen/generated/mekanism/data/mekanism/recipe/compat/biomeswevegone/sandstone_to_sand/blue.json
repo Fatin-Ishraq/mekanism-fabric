@@ -8,7 +8,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:blue_sandstone_blocks"
+    "ingredient": "#biomeswevegone:blue_sandstone_blocks"
   },
   "output": {
     "count": 2,

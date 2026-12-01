@@ -9,7 +9,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:white_dacite_tile_wall"
+    "ingredient": "biomeswevegone:white_dacite_tile_wall"
   },
   "output": {
     "count": 1,

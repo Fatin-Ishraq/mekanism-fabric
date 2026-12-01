@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:skyris_trapdoor"
+    "ingredient": "biomeswevegone:skyris_trapdoor"
   },
   "main_output": {
     "count": 3,

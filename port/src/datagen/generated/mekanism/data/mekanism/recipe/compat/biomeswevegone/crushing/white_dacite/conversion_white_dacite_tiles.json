@@ -9,7 +9,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:white_dacite_tiles"
+    "ingredient": "biomeswevegone:white_dacite_tiles"
   },
   "output": {
     "count": 1,

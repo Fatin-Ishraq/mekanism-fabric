@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:white_mangrove_trapdoor"
+    "ingredient": "biomeswevegone:white_mangrove_trapdoor"
   },
   "main_output": {
     "count": 3,

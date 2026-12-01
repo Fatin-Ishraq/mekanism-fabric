@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:witch_hazel_fence_gate"
+    "ingredient": "biomeswevegone:witch_hazel_fence_gate"
   },
   "main_output": {
     "count": 2,

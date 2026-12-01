@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:green_enchanted_logs"
+    "ingredient": "#biomeswevegone:green_enchanted_logs"
   },
   "main_output": {
     "count": 6,

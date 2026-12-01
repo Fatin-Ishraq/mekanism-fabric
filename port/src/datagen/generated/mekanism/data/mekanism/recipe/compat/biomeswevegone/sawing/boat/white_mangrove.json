@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:white_mangrove_boat"
+    "ingredient": "biomeswevegone:white_mangrove_boat"
   },
   "main_output": {
     "count": 5,

@@ -8,7 +8,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:red_rock_stairs"
+    "ingredient": "biomeswevegone:red_rock_stairs"
   },
   "output": {
     "count": 1,

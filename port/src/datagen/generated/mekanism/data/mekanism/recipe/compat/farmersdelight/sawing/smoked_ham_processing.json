@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "farmersdelight:smoked_ham"
+    "ingredient": "farmersdelight:smoked_ham"
   },
   "main_output": {
     "count": 2,

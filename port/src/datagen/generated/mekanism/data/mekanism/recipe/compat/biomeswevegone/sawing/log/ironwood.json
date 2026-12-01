@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:ironwood_logs"
+    "ingredient": "#biomeswevegone:ironwood_logs"
   },
   "main_output": {
     "count": 6,

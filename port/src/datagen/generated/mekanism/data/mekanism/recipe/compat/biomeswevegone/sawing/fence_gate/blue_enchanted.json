@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:blue_enchanted_fence_gate"
+    "ingredient": "biomeswevegone:blue_enchanted_fence_gate"
   },
   "main_output": {
     "count": 2,

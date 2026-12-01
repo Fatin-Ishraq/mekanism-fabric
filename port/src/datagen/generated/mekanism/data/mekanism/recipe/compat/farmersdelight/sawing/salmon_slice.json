@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "minecraft:cooked_salmon"
+    "ingredient": "minecraft:cooked_salmon"
   },
   "main_output": {
     "count": 2,

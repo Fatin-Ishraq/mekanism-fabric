@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:spirit_hanging_sign"
+    "ingredient": "biomeswevegone:spirit_hanging_sign"
   },
   "main_output": {
     "count": 2,

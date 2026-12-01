@@ -9,7 +9,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:red_rock_slab"
+    "ingredient": "biomeswevegone:red_rock_slab"
   },
   "output": {
     "count": 1,

@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:maple_logs"
+    "ingredient": "#biomeswevegone:maple_logs"
   },
   "main_output": {
     "count": 6,

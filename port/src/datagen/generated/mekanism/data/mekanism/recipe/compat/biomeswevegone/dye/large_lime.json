@@ -15,7 +15,7 @@
   "type": "mekanism:enriching",
   "input": {
     "count": 1,
-    "tag": "biomeswevegone:dye/makes_2_lime_dye"
+    "ingredient": "#biomeswevegone:dye/makes_2_lime_dye"
   },
   "output": {
     "count": 4,

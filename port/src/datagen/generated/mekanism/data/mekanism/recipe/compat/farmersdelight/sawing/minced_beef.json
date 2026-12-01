@@ -8,7 +8,7 @@
   "type": "mekanism:sawing",
   "input": {
     "count": 1,
-    "item": "minecraft:beef"
+    "ingredient": "minecraft:beef"
   },
   "main_output": {
     "count": 2,

@@ -8,7 +8,7 @@
   "type": "mekanism:crushing",
   "input": {
     "count": 1,
-    "item": "biomeswevegone:red_rock_brick_slab"
+    "ingredient": "biomeswevegone:red_rock_brick_slab"
   },
   "output": {
     "count": 1,
