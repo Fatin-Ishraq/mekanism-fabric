@@ -84,7 +84,7 @@ extendable method net/minecraft/world/level/ServerExplosion createFire (Ljava/ut
 accessible field net/minecraft/world/level/ServerExplosion fire Z
 extendable method net/minecraft/world/level/ServerExplosion interactsWithBlocks ()Z
 extendable method net/minecraft/world/level/ServerExplosion interactWithBlocks (Ljava/util/List;)V
-extendable method net/minecraft/world/level/ServerExplosion hurtEntities (Ljava/util/List;)V
+extendable method net/minecraft/world/level/ServerExplosion hurtEntities ()V
 accessible method net/minecraft/client/gui/GuiGraphicsExtractor blitTiledSprite (Lcom/mojang/blaze3d/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
 accessible field net/minecraft/client/color/block/BlockColors BLANK_LAYER Lnet/minecraft/client/color/block/BlockTintSource;
 accessible field net/minecraft/world/entity/item/PrimedTnt explosionPower F
